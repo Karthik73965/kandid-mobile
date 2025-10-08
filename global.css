@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.y-text {
+  color: #FFF500;
+}
+
+.btn-bg {
+  background-color: #FFF100;
+}
